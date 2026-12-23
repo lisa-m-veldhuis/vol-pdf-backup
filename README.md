@@ -1,0 +1,1 @@
+Triggers docker volume backups for invoice PDFs by polling an HTTP URL, respects NO_COLOR on diagnostics, and outputs Prometheus metrics.
