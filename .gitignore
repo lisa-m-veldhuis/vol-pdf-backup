@@ -1,0 +1,6 @@
+# vol-pdf-backup (lisa-m-veldhuis) local ignores
+.pytest_cache/
+.DS_Store
+*.swp
+.env
+data/
